@@ -128,6 +128,16 @@ if (!db.migrations.includes('add-levita-v1')) {
   queueMicrotask(() => save());
 }
 
+if (!db.migrations.includes('add-rutea-v1')) {
+  const d = defaultProjects.find((x) => x.id === 'rutea');
+  if (d && !db.projects?.some((x) => x.id === 'rutea')) {
+    const max = Math.max(0, ...(db.projects ?? []).map((x) => (x.order < 99 ? x.order : 0)));
+    (db.projects ??= []).push({ ...structuredClone(d), visible: true, order: max + 1 });
+  }
+  db.migrations.push('add-rutea-v1');
+  queueMicrotask(() => save());
+}
+
 export const UPLOAD_DIR = path.join(DATA_DIR, 'uploads');
 
 let timer: NodeJS.Timeout | null = null;

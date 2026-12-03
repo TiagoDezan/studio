@@ -177,6 +177,27 @@ export const projects: Project[] = [
     gallery: ['/projects/lacesta-1.webp', '/projects/lacesta-2.webp'],
     status: { pt: 'Em breve na App Store', es: 'Muy pronto en el App Store', en: 'Coming soon to the App Store' },
   },
+  {
+    id: 'rutea',
+    kind: 'own',
+    name: 'Rutea',
+    tag: { pt: 'Rotas de entrega · iPhone e Android', es: 'Rutas de reparto · iPhone y Android', en: 'Delivery routes · iPhone & Android' },
+    summary: {
+      pt: 'O app do entregador: escaneie a etiqueta do pacote, importe fotos da galeria ou dite os endereços, e o Rutea monta a melhor rota a partir de onde você está. Depois é entregar parada a parada, com mapa em tela cheia e navegação.',
+      es: 'La app del repartidor: escanea la etiqueta del paquete, importa fotos de la galería o dicta las direcciones, y Rutea monta la mejor ruta desde donde estás. Después, entrega parada a parada, con mapa a pantalla completa y navegación.',
+      en: 'The delivery driver app: scan the parcel label, import photos from your library or dictate the addresses, and Rutea builds the best route from where you are. Then deliver stop by stop, with a full-screen map and navigation.',
+    },
+    details: {
+      pt: 'A leitura da etiqueta acontece no próprio iPhone e o endereço é conferido antes de entrar na rota. Cada parada guarda notas, telefone do destinatário e tamanho do pacote, de carta a extra grande. Três perfis de rota (equilibrada, econômica e rápida) e um resumo com quilômetros, tempo e combustível economizados.\n\nGrátis até 10 paradas por rota. O Rutea Pro libera paradas ilimitadas e leitura com IA para etiquetas difíceis, com 3 dias grátis. Em espanhol, português, inglês, francês, italiano e alemão.',
+      es: 'La lectura de la etiqueta se hace en el propio iPhone y la dirección se comprueba antes de entrar en la ruta. Cada parada guarda notas, teléfono del destinatario y tamaño del paquete, de carta a extra grande. Tres perfiles de ruta (equilibrada, económica y rápida) y un resumen con los kilómetros, el tiempo y el combustible ahorrados.\n\nGratis hasta 10 paradas por ruta. Rutea Pro desbloquea paradas ilimitadas y lectura con IA para etiquetas difíciles, con 3 días gratis. En español, portugués, inglés, francés, italiano y alemán.',
+      en: 'Labels are read on the iPhone itself and each address is checked before it joins the route. Every stop keeps notes, the recipient phone and the package size, from letter to extra large. Three route profiles (balanced, economical and fast) and a summary of the kilometres, time and fuel saved.\n\nFree up to 10 stops per route. Rutea Pro unlocks unlimited stops and AI reading for hard labels, with a 3-day free trial. In Spanish, Portuguese, English, French, Italian and German.',
+    },
+    stack: ['SwiftUI', 'Kotlin', 'Jetpack Compose', 'Vision', 'Fastify', 'PostgreSQL', 'StoreKit'],
+    image: '/projects/rutea-1.webp',
+    gallery: ['/projects/rutea-1.webp', '/projects/rutea-2.webp', '/projects/rutea-3.webp', '/projects/rutea-4.webp'],
+    policy: 'rutea',
+    status: { pt: 'Em breve na App Store', es: 'Muy pronto en el App Store', en: 'Coming soon to the App Store' },
+  },
 ];
 
 export const t = {
