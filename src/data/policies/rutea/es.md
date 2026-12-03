@@ -1,0 +1,66 @@
+# Política de Privacidad · Rutea
+
+_Última actualización: 3 de diciembre de 2026_
+
+Rutea es una app de Noob Perdido Studio para repartidores: lee las direcciones de las etiquetas de los paquetes, ordena las paradas en la mejor ruta y te lleva hasta cada una. Esta política explica qué datos guarda la app, para qué y cómo puedes borrarlos.
+
+## Resumen
+
+Rutea guarda solo lo necesario para planificar y hacer tus rutas. No tiene anuncios, no te rastrea entre apps y webs, y no vende ni comparte tus datos para publicidad.
+
+## Datos que guardamos
+
+- **Cuenta:** correo electrónico, nombre y contraseña (guardada de forma segura por nuestro proveedor de autenticación). Si inicias sesión con Apple, recibimos el nombre y el correo que Apple comparta (puede ser un correo de retransmisión).
+- **Rutas y entregas:** las direcciones de las paradas y, si las añades, el nombre y el teléfono del destinatario, notas, prioridad, horario y el resultado de cada entrega. Los datos personales de los destinatarios se guardan cifrados.
+- **Ajustes:** perfil de ruta, app de navegación preferida, apariencia y si autorizas la lectura con IA.
+- **Suscripción:** la confirmación de compra de Rutea Pro que envía la App Store o Google Play.
+
+## Para qué los usamos
+
+Solo para que la app funcione: iniciar sesión, encontrar las direcciones en el mapa, calcular el orden de las paradas, sincronizar entre dispositivos, mostrarte tus estadísticas y activar Rutea Pro. No usamos los datos para publicidad ni para crear perfiles.
+
+## Cámara y fotos
+
+La etiqueta se lee en el propio dispositivo. La foto no sale del teléfono, salvo en un caso: si tienes Rutea Pro y activas la lectura con IA, la foto de una etiqueta difícil se envía a Anthropic (Claude) para leer la dirección. Anthropic la procesa para darnos el resultado y no la usa para entrenar sus modelos. Puedes desactivar este permiso en cualquier momento en Ajustes.
+
+## Ubicación
+
+La ubicación se usa solo con la app abierta, para calcular la ruta desde donde estás, seguir tu posición en el mapa y avisarte si te sales de la ruta. No guardamos tu historial de ubicaciones.
+
+## Dónde se guardan
+
+Las cuentas se gestionan con Supabase y los datos de rutas se guardan en su base de datos, en servidores de la Unión Europea (Irlanda, eu-west-1). Nuestra API funciona en un servidor en la Unión Europea. La conexión siempre va cifrada.
+
+## Terceros
+
+- **Supabase:** cuentas, inicio de sesión y base de datos.
+- **Mapas y direcciones:** CartoCiudad (Instituto Geográfico Nacional), Nominatim (OpenStreetMap), OSRM y Valhalla reciben las direcciones o coordenadas necesarias para encontrar cada parada y calcular la ruta, sin tu nombre ni tu correo.
+- **Anthropic:** solo para la lectura con IA, como se explica arriba.
+- **Resend:** envía los correos con los códigos de verificación.
+- **Apple y Google:** inicio de sesión con Apple y pagos de las suscripciones.
+
+No usamos herramientas de analítica, publicidad ni rastreo de terceros.
+
+## Suscripciones
+
+Rutea Pro se compra con tu cuenta de Apple (App Store) o de Google (Google Play). Ellos procesan el pago; nosotros solo recibimos la confirmación de la compra, que se valida en nuestro servidor. No recibimos ni guardamos datos de tarjeta ni de pago.
+
+## Cuánto tiempo
+
+Los datos personales de las entregas (nombres, teléfonos y notas) se borran automáticamente a los 90 días. El resto de los datos se guarda mientras exista tu cuenta.
+
+## Tus derechos y cómo borrar la cuenta
+
+Puedes borrar tu cuenta y todos tus datos en la app, en Ajustes › Eliminar mi cuenta. Para recibir una copia de tus datos, corregirlos o cualquier otra solicitud prevista en el RGPD, escribe a studio@noobperdido.com desde el correo de la cuenta. Respondemos en un plazo máximo de 30 días. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).
+
+## Menores
+
+Rutea está pensada para profesionales del reparto y no está dirigida a menores de 16 años.
+
+## Cambios
+
+Si esta política cambia, actualizamos la fecha al principio de esta página y, si el cambio es importante, avisamos en la app.
+
+## Contacto
+
+Noob Perdido Studio · studio@noobperdido.com
