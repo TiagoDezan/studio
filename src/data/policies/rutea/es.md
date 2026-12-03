@@ -23,6 +23,10 @@ Solo para que la app funcione: iniciar sesión, encontrar las direcciones en el 
 
 La etiqueta se lee en el propio dispositivo. La foto no sale del teléfono, salvo en un caso: si tienes Rutea Pro y activas la lectura con IA, la foto de una etiqueta difícil se envía a Anthropic (Claude) para leer la dirección. Anthropic la procesa para darnos el resultado y no la usa para entrenar sus modelos. Puedes desactivar este permiso en cualquier momento en Ajustes.
 
+## Fotos de la galería y voz
+
+Si importas fotos de etiquetas desde tu galería, la app solo accede a las fotos que eliges y las lee en el dispositivo, igual que con la cámara. Si dictas direcciones, el micrófono se usa solo mientras escuchas: el reconocimiento de voz lo hace Apple (en el propio iPhone cuando el idioma lo permite) y solo nos llega el texto de la dirección. No guardamos grabaciones de voz.
+
 ## Ubicación
 
 La ubicación se usa solo con la app abierta, para calcular la ruta desde donde estás, seguir tu posición en el mapa y avisarte si te sales de la ruta. No guardamos tu historial de ubicaciones.
@@ -37,7 +41,7 @@ Las cuentas se gestionan con Supabase y los datos de rutas se guardan en su base
 - **Mapas y direcciones:** CartoCiudad (Instituto Geográfico Nacional), Nominatim (OpenStreetMap), OSRM y Valhalla reciben las direcciones o coordenadas necesarias para encontrar cada parada y calcular la ruta, sin tu nombre ni tu correo.
 - **Anthropic:** solo para la lectura con IA, como se explica arriba.
 - **Resend:** envía los correos con los códigos de verificación.
-- **Apple y Google:** inicio de sesión con Apple y pagos de las suscripciones.
+- **Apple y Google:** inicio de sesión con Apple, reconocimiento de voz y pagos de las suscripciones.
 
 No usamos herramientas de analítica, publicidad ni rastreo de terceros.
 

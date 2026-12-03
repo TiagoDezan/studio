@@ -23,6 +23,10 @@ Only to make the app work: signing in, finding addresses on the map, ordering yo
 
 Labels are read on your device. The photo doesn't leave your phone, with one exception: if you have Rutea Pro and turn on AI reading, the photo of a hard-to-read label is sent to Anthropic (Claude) to read the address. Anthropic processes it to return the result and doesn't use it to train its models. You can turn this permission off at any time in Settings.
 
+## Library photos and voice
+
+If you import label photos from your library, the app only accesses the photos you pick and reads them on the device, just like with the camera. If you dictate addresses, the microphone is used only while you are listening: speech recognition is done by Apple (on the iPhone itself when the language allows it) and we only receive the text of the address. We do not keep voice recordings.
+
 ## Location
 
 Location is used only while the app is open, to plan the route from where you are, follow you on the map and warn you if you leave the route. We don't keep a location history.
@@ -37,7 +41,7 @@ Accounts are managed with Supabase and route data is stored in its database, on 
 - **Maps and addresses:** CartoCiudad (Spain's National Geographic Institute), Nominatim (OpenStreetMap), OSRM and Valhalla receive the addresses or coordinates needed to find each stop and plan the route, without your name or email.
 - **Anthropic:** only for AI reading, as described above.
 - **Resend:** sends the emails with verification codes.
-- **Apple and Google:** Sign in with Apple and subscription payments.
+- **Apple and Google:** Sign in with Apple, speech recognition and subscription payments.
 
 We don't use any third-party analytics, advertising or tracking tools.
 
