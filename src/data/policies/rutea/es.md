@@ -1,6 +1,6 @@
 # Política de Privacidad · Rutea
 
-_Última actualización: 3 de diciembre de 2026_
+_Última actualización: 10 de diciembre de 2026_
 
 Rutea es una app de Noob Perdido Studio para repartidores: lee las direcciones de las etiquetas de los paquetes, ordena las paradas en la mejor ruta y te lleva hasta cada una. Esta política explica qué datos guarda la app, para qué y cómo puedes borrarlos.
 
@@ -27,9 +27,17 @@ La etiqueta se lee en el propio dispositivo. La foto no sale del teléfono, salv
 
 Si importas fotos de etiquetas desde tu galería, la app solo accede a las fotos que eliges y las lee en el dispositivo, igual que con la cámara. Si dictas direcciones, el micrófono se usa solo mientras escuchas: el reconocimiento de voz lo hace Apple (en el propio iPhone cuando el idioma lo permite) y solo nos llega el texto de la dirección. No guardamos grabaciones de voz.
 
+## Comprobantes y notas de direcciones
+
+La foto, la firma y el nombre de quien recibe se guardan solo en tu móvil y se borran a los 90 días. Las notas y el punto exacto de cada dirección también se guardan solo en el móvil, hasta que los borres. Nada de esto se envía a nuestros servidores. Esta información solo sale del móvil si tú la compartes, por ejemplo, un comprobante o el resumen del día en PDF u hoja de cálculo. Según tus ajustes, puede formar parte de la copia de seguridad que Apple hace del iPhone. Puedes borrarla en Ajustes › Entregas, y también se borra con tu cuenta.
+
+## Mensajes al cliente
+
+Cuando avisas a un cliente, la app prepara el mensaje y abre WhatsApp o los mensajes del móvil. Lo envías tú. Nosotros no recibimos el mensaje.
+
 ## Ubicación
 
-La ubicación se usa solo con la app abierta, para calcular la ruta desde donde estás, seguir tu posición en el mapa y avisarte si te sales de la ruta. No guardamos tu historial de ubicaciones.
+La ubicación se usa para calcular la ruta desde donde estás, seguir tu posición en el mapa, darte las indicaciones del GPS, mostrar direcciones cercanas y avisarte al llegar a cada parada. Mientras hay una ruta en curso, la app también la usa con el móvil bloqueado o con otra app abierta, y deja de hacerlo cuando la ruta termina. Puedes desactivar el aviso de llegada en Ajustes y retirar el permiso en los ajustes del móvil. No guardamos tu historial de ubicaciones. Solo guardamos el punto de inicio de la ruta y, si quieres, el punto exacto de una puerta.
 
 ## Dónde se guardan
 
@@ -38,7 +46,7 @@ Las cuentas se gestionan con Supabase y los datos de rutas se guardan en su base
 ## Terceros
 
 - **Supabase:** cuentas, inicio de sesión y base de datos.
-- **Mapas y direcciones:** CartoCiudad (Instituto Geográfico Nacional), Nominatim (OpenStreetMap), OSRM y Valhalla reciben las direcciones o coordenadas necesarias para encontrar cada parada y calcular la ruta, sin tu nombre ni tu correo.
+- **Mapas y direcciones:** CartoCiudad (Instituto Geográfico Nacional), Nominatim (OpenStreetMap), Photon (Komoot), OSRM, Valhalla, Apple Maps (en el iPhone) y OpenFreeMap (mapa en Android) reciben las direcciones o coordenadas necesarias para encontrar cada parada, mostrar el mapa, calcular la ruta y guiarte, sin tu nombre ni tu correo.
 - **Anthropic:** solo para la lectura con IA, como se explica arriba.
 - **Resend:** envía los correos con los códigos de verificación.
 - **Apple y Google:** inicio de sesión con Apple, reconocimiento de voz y pagos de las suscripciones.
