@@ -15,7 +15,8 @@ Rutea keeps only what it needs to plan and run your routes. It has no ads, doesn
 - **Settings:** route profile, preferred navigation app, appearance and whether you allow AI reading.
 - **Vehicle:** its type and, if you enter them, the plate, make and model.
 - **Places:** the warehouses, offices and frequent addresses you save.
-- **Company:** if you create or join a company, its name, your role and the routes it gives you.
+- **Company:** if you create or join a company, its name, your role, the routes it gives you and what it enters to share them out: your vehicle's capacity and what you can carry (for example, chilled goods or heavy parcels).
+- **Company routes:** proofs of delivery, door notes and exact door points, and the customer's tracking link, as described below.
 - **Subscription:** the Rutea Pro purchase confirmation sent by the App Store or Google Play.
 
 ## How we use it
@@ -32,11 +33,24 @@ If you import label photos from your library, the app only accesses the photos y
 
 ## Proof of delivery and address notes
 
-The photo, the signature and the name of whoever received the parcel stay on your phone only and are deleted after 90 days. Notes and the exact spot of each address also stay on your phone only, until you delete them. None of this is sent to our servers. This information only leaves your phone if you share it, for example a proof of delivery or the day summary as a PDF or spreadsheet. Depending on your settings, it may be part of the backup Apple makes of your iPhone. You can delete it under Settings › Deliveries, and it is also deleted with your account.
+The photo, the signature and the name of whoever received the parcel stay on your phone only and are deleted after 90 days, except on a company's routes (see the next paragraph). Notes and the exact spot of each address also stay on your phone only, until you delete them. On your personal routes, none of this is sent to our servers. This information only leaves your phone if you share it, for example a proof of delivery or the day summary as a PDF or spreadsheet. Depending on your settings, it may be part of the backup Apple makes of your iPhone. You can delete it under Settings › Deliveries, and it is also deleted with your account.
+
+A company's routes are different:
+
+- **Proofs:** the photo, the signature, the name of whoever received the parcel and the time are sent to our server so the company's managers can see them. The name and the images are stored encrypted. They are deleted 90 days after the route ends or, if it is never finished, 180 days after its last change. If you delete the proof from your phone, the company keeps its copy.
+- **Door notes and points:** the company's team shares them. Anyone with a delivery at that address sees the note, the exact point and the name of whoever saved them. Notes are stored encrypted. They are deleted when someone on the team deletes them or after a year without deliveries at that address. Write only what is needed to deliver.
 
 ## Messages to customers
 
 When you notify a customer, the app prepares the message and opens WhatsApp or your phone's messages. You are the one who sends it. We don't receive the message.
+
+## Tracking link for customers
+
+On a company's routes, the message can include a link for the customer to follow the delivery. Whoever opens it needs no account and sees the company's name, the driver's first name, the delivery's status, the estimated arrival time and how many stops are left. They don't see other customers' addresses or data.
+
+The driver's position only appears on the map when that customer's stop is the next one, and only if the driver has agreed to share their location. Anyone with the link can see this page, so it should be sent only to the customer. The link stops working two days after the delivery.
+
+The page uses no cookies or analytics tools. If you received one of these links, the company making the delivery is responsible for your data: contact it for any request. You can also write to us and we will pass your request on to the company.
 
 ## Location
 
@@ -46,20 +60,23 @@ Location is used to plan the route from where you are, follow you on the map, gi
 
 A company can use Rutea to organize its drivers' routes. You only join a company by entering an invitation code, and you can leave at any time under Settings › Company.
 
-The company's managers see your name, your email, your vehicle and the company routes given to you, with their stops and the result of each delivery. They don't see your personal routes or your places. Photos, signatures and address notes still stay on your phone only.
+The company's managers see your name, your email, your vehicle and the company routes given to you, with their stops and the result and proof of each delivery. They also see a report per driver with the number of routes, distance, time and deliveries made and not made. They don't see your personal routes or your places. Proofs and notes from your personal routes still stay on your phone only.
 
-The company only sees your location if you agree to share it. While you drive a company route, the app sends your position to our server about four times a minute, also with the phone locked or another app open. We keep only the latest position, which replaces the one before, and delete it when the route ends or when you stop sharing. There is no history of where you have been. You can change your choice at any time under Settings › Company.
+Managers can import stops from a spreadsheet. The file is read on our server and is not kept: only the stops the manager confirms are saved.
+
+The company only sees your location if you agree to share it. If you do, the customer of the next stop can also see it while you are on your way to them, if they received the link. While you drive a company route, the app sends your position to our server about four times a minute, also with the phone locked or another app open. We keep only the latest position, which replaces the one before, and delete it when the route ends or when you stop sharing. There is no history of where you have been. You can change your choice at any time under Settings › Company.
 
 The company decides what it uses its route data for and must inform its drivers. We process that data on its behalf.
 
 ## Where it's stored
 
-Accounts are managed with Supabase and route data is stored in its database, on servers in the European Union (Ireland, eu-west-1). Our API runs on a server in the European Union. Connections are always encrypted.
+Accounts are managed with Supabase and route data is stored in its database, on servers in the European Union (Ireland, eu-west-1). Our API runs on a server in the European Union, where the photos and signatures of company routes are also stored. Connections are always encrypted.
 
 ## Third parties
 
 - **Supabase:** accounts, sign-in and database.
-- **Maps and addresses:** CartoCiudad (Spain's National Geographic Institute), Nominatim (OpenStreetMap), Photon (Komoot), OSRM, Valhalla, Apple Maps (on iPhone) and OpenFreeMap (the map on Android) receive the addresses or coordinates needed to find each stop, show the map, plan the route and guide you, without your name or email.
+- **Maps and addresses:** CartoCiudad (Spain's National Geographic Institute), Nominatim (OpenStreetMap), Photon (Komoot), OSRM, Valhalla, Apple Maps (on iPhone) and OpenFreeMap (the map on Android and on the customer's page) receive the addresses or coordinates needed to find each stop, show the map, plan the route and guide you, without your name or email.
+- **jsDelivr:** provides the map software on the customer's page, when there is a driver to show. Like OpenFreeMap, it receives the IP address of whoever opens the page.
 - **Anthropic:** only for AI reading, as described above.
 - **Resend:** sends the emails with verification codes.
 - **Apple and Google:** Sign in with Apple, speech recognition and subscription payments.
@@ -72,9 +89,9 @@ Rutea Pro is bought with your Apple account (App Store) or Google account (Googl
 
 ## How long
 
-Delivery personal data (names, phone numbers and notes) is deleted automatically after 90 days. Everything else is kept while your account exists.
+Delivery personal data (names, phone numbers and notes) is deleted automatically after 90 days. Proofs, door notes and the customer link on company routes follow the periods given in the sections above. Everything else is kept while your account exists.
 
-A company's routes belong to the company. If you leave it, the routes you haven't finished go back to the company and the ones already done stay in its history. If you delete your account, those routes are no longer linked to you, although the name the manager gave the route may include yours. If the owner deletes their account, the company passes to another manager; if there is none, it is deleted with all its routes.
+A company's routes belong to the company. If you leave it, the routes you haven't finished go back to the company and the ones already done stay in its history. If you delete your account, those routes and their proofs stay with the company but are no longer linked to you, although the name the manager gave the route may include yours. If the owner deletes their account, the company passes to another manager; if there is none, it is deleted with all its routes.
 
 ## Your rights and deleting your account
 

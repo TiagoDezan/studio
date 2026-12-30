@@ -15,7 +15,8 @@ O Rutea guarda só o necessário para planejar e fazer as suas rotas. Não tem a
 - **Ajustes:** perfil de rota, app de navegação preferido, aparência e se você autoriza a leitura com IA.
 - **Veículo:** o tipo e, se você os escrever, a placa, a marca e o modelo.
 - **Lugares:** os armazéns, escritórios e endereços frequentes que você guardar.
-- **Empresa:** se você criar uma empresa ou entrar em uma, o nome dela, o seu papel e as rotas que ela lhe dá.
+- **Empresa:** se você criar uma empresa ou entrar em uma, o nome dela, o seu papel, as rotas que ela lhe dá e o que ela indicar para as repartir: a capacidade do seu veículo e o que você pode levar (por exemplo, frio ou volumes pesados).
+- **Rotas de empresa:** os comprovantes de entrega, as notas e os pontos exatos das portas e o link de acompanhamento do cliente, como explicado abaixo.
 - **Assinatura:** a confirmação de compra do Rutea Pro enviada pela App Store ou pelo Google Play.
 
 ## Para que os usamos
@@ -32,11 +33,24 @@ Se você importar fotos de etiquetas da galeria, o app acessa apenas as fotos qu
 
 ## Comprovantes e notas dos endereços
 
-A foto, a assinatura e o nome de quem recebeu ficam só no seu celular e são apagados após 90 dias. As notas e o ponto exato de cada endereço também ficam só no celular, até você os apagar. Nada disso é enviado aos nossos servidores. Essas informações só saem do celular se você as compartilhar, por exemplo, um comprovante ou o resumo do dia em PDF ou planilha. Dependendo dos seus ajustes, podem fazer parte da cópia de segurança que a Apple faz do iPhone. Você pode apagá-las em Ajustes › Entregas, e elas também são apagadas com a sua conta.
+A foto, a assinatura e o nome de quem recebeu ficam só no seu celular e são apagados após 90 dias, exceto nas rotas de uma empresa (veja o parágrafo seguinte). As notas e o ponto exato de cada endereço também ficam só no celular, até você os apagar. Nas suas rotas pessoais, nada disso é enviado aos nossos servidores. Essas informações só saem do celular se você as compartilhar, por exemplo, um comprovante ou o resumo do dia em PDF ou planilha. Dependendo dos seus ajustes, podem fazer parte da cópia de segurança que a Apple faz do iPhone. Você pode apagá-las em Ajustes › Entregas, e elas também são apagadas com a sua conta.
+
+Nas rotas de uma empresa é diferente:
+
+- **Comprovantes:** a foto, a assinatura, o nome de quem recebeu e a hora são enviados ao nosso servidor, para os gestores da empresa os verem. O nome e as imagens são guardados cifrados. São apagados 90 dias depois de a rota terminar ou, se ela nunca for terminada, 180 dias depois da última alteração. Se você apagar o comprovante do celular, a empresa conserva a cópia dela.
+- **Notas e pontos das portas:** a equipe da empresa partilha-os. Quem tem uma entrega nesse endereço vê a nota, o ponto exato e o nome de quem os guardou. As notas são guardadas cifradas. São apagadas quando alguém da equipe as apaga ou após um ano sem entregas nesse endereço. Escreva só o necessário para entregar.
 
 ## Mensagens ao cliente
 
 Quando você avisa um cliente, o app prepara a mensagem e abre o WhatsApp ou as mensagens do celular. É você quem envia. Nós não recebemos a mensagem.
+
+## Link de acompanhamento para o cliente
+
+Nas rotas de uma empresa, a mensagem pode incluir um link para o cliente acompanhar a entrega. Quem o abre não precisa de conta e vê o nome da empresa, o primeiro nome do entregador, o estado da entrega, a hora aproximada de chegada e quantas paradas faltam. Não vê os endereços nem os dados de outros clientes.
+
+A posição do entregador só aparece no mapa quando a próxima parada é a desse cliente, e só se o entregador tiver aceitado compartilhar a localização. Qualquer pessoa com o link pode ver esta página, por isso ele deve ser enviado só ao cliente. O link deixa de funcionar dois dias depois da entrega.
+
+A página não usa cookies nem ferramentas de análise. Se você recebeu um destes links, a responsável pelos seus dados é a empresa que faz a entrega: fale com ela para qualquer pedido. Também pode escrever para nós, e encaminharemos o pedido à empresa.
 
 ## Localização
 
@@ -46,20 +60,23 @@ A localização é usada para calcular a rota a partir de onde você está, segu
 
 Uma empresa pode usar o Rutea para organizar as rotas dos seus entregadores. Só entra em uma empresa quem escreve um código de convite, e você pode sair quando quiser em Ajustes › Empresa.
 
-Os gestores da empresa veem o seu nome, o seu e-mail, o seu veículo e as rotas da empresa que lhe foram dadas, com as paradas e o resultado de cada entrega. Não veem as suas rotas pessoais nem os seus lugares. As fotos, as assinaturas e as notas de endereço continuam só no seu celular.
+Os gestores da empresa veem o seu nome, o seu e-mail, o seu veículo e as rotas da empresa que lhe foram dadas, com as paradas, o resultado e o comprovante de cada entrega. Também veem um relatório por entregador com o número de rotas, a distância, o tempo e as entregas feitas e não feitas. Não veem as suas rotas pessoais nem os seus lugares. Os comprovantes e as notas das suas rotas pessoais continuam só no seu celular.
 
-A empresa só vê a sua localização se você aceitar compartilhá-la. Enquanto você faz uma rota da empresa, o app envia a sua posição ao nosso servidor cerca de quatro vezes por minuto, também com o celular bloqueado ou com outro app aberto. Guardamos só a última posição, que substitui a anterior, e a apagamos quando a rota termina ou quando você deixa de compartilhar. Não há histórico de percursos. Você pode mudar a sua escolha a qualquer momento em Ajustes › Empresa.
+Os gestores podem importar as paradas de uma planilha. O arquivo é lido no nosso servidor e não é guardado: só ficam as paradas que o gestor confirmar.
+
+A empresa só vê a sua localização se você aceitar compartilhá-la. Se aceitar, o cliente da próxima parada também pode vê-la enquanto você vai até ele, se tiver recebido o link. Enquanto você faz uma rota da empresa, o app envia a sua posição ao nosso servidor cerca de quatro vezes por minuto, também com o celular bloqueado ou com outro app aberto. Guardamos só a última posição, que substitui a anterior, e a apagamos quando a rota termina ou quando você deixa de compartilhar. Não há histórico de percursos. Você pode mudar a sua escolha a qualquer momento em Ajustes › Empresa.
 
 A empresa decide para que usa os dados das suas rotas e deve informar os seus entregadores. Nós tratamos esses dados por conta dela.
 
 ## Onde ficam guardados
 
-As contas são geridas com o Supabase e os dados das rotas ficam na sua base de dados, em servidores na União Europeia (Irlanda, eu-west-1). A nossa API funciona num servidor na União Europeia. A ligação é sempre cifrada.
+As contas são geridas com o Supabase e os dados das rotas ficam na sua base de dados, em servidores na União Europeia (Irlanda, eu-west-1). A nossa API funciona num servidor na União Europeia, onde ficam também as fotos e as assinaturas das rotas de empresa. A ligação é sempre cifrada.
 
 ## Terceiros
 
 - **Supabase:** contas, início de sessão e base de dados.
-- **Mapas e endereços:** CartoCiudad (Instituto Geográfico Nacional de Espanha), Nominatim (OpenStreetMap), Photon (Komoot), OSRM, Valhalla, Apple Maps (no iPhone) e OpenFreeMap (mapa no Android) recebem os endereços ou coordenadas necessários para encontrar cada parada, mostrar o mapa, calcular a rota e guiar você, sem o seu nome nem o seu e-mail.
+- **Mapas e endereços:** CartoCiudad (Instituto Geográfico Nacional de Espanha), Nominatim (OpenStreetMap), Photon (Komoot), OSRM, Valhalla, Apple Maps (no iPhone) e OpenFreeMap (mapa no Android e na página do cliente) recebem os endereços ou coordenadas necessários para encontrar cada parada, mostrar o mapa, calcular a rota e guiar você, sem o seu nome nem o seu e-mail.
+- **jsDelivr:** fornece o programa do mapa na página do cliente, quando há um entregador para mostrar. Como o OpenFreeMap, recebe o endereço IP de quem abre a página.
 - **Anthropic:** só para a leitura com IA, como explicado acima.
 - **Resend:** envia os e-mails com os códigos de verificação.
 - **Apple e Google:** entrar com a Apple, reconhecimento de voz e pagamentos das assinaturas.
@@ -72,9 +89,9 @@ O Rutea Pro é comprado com a sua conta Apple (App Store) ou Google (Google Play
 
 ## Por quanto tempo
 
-Os dados pessoais das entregas (nomes, telefones e notas) são apagados automaticamente ao fim de 90 dias. O resto dos dados é guardado enquanto a sua conta existir.
+Os dados pessoais das entregas (nomes, telefones e notas) são apagados automaticamente ao fim de 90 dias. Os comprovantes, as notas das portas e o link do cliente nas rotas de empresa têm os prazos indicados nas secções acima. O resto dos dados é guardado enquanto a sua conta existir.
 
-As rotas de uma empresa pertencem à empresa. Se você sair dela, as rotas que não terminou voltam para a empresa e as já feitas ficam no histórico dela. Se você apagar a sua conta, essas rotas deixam de estar ligadas a você, embora o nome que o gestor deu à rota possa incluir o seu. Se o dono apagar a conta, a empresa passa para outro gestor; se não houver nenhum, é apagada com todas as suas rotas.
+As rotas de uma empresa pertencem à empresa. Se você sair dela, as rotas que não terminou voltam para a empresa e as já feitas ficam no histórico dela. Se você apagar a sua conta, essas rotas e os seus comprovantes ficam na empresa, mas deixam de estar ligados a você, embora o nome que o gestor deu à rota possa incluir o seu. Se o dono apagar a conta, a empresa passa para outro gestor; se não houver nenhum, é apagada com todas as suas rotas.
 
 ## Os seus direitos e como apagar a conta
 
