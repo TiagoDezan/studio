@@ -1,6 +1,6 @@
 # Política de Privacidad · Rutea
 
-_Última actualización: 10 de diciembre de 2026_
+_Última actualización: 30 de diciembre de 2026_
 
 Rutea es una app de Noob Perdido Studio para repartidores: lee las direcciones de las etiquetas de los paquetes, ordena las paradas en la mejor ruta y te lleva hasta cada una. Esta política explica qué datos guarda la app, para qué y cómo puedes borrarlos.
 
@@ -13,6 +13,9 @@ Rutea guarda solo lo necesario para planificar y hacer tus rutas. No tiene anunc
 - **Cuenta:** correo electrónico, nombre y contraseña (guardada de forma segura por nuestro proveedor de autenticación). Si inicias sesión con Apple, recibimos el nombre y el correo que Apple comparta (puede ser un correo de retransmisión).
 - **Rutas y entregas:** las direcciones de las paradas y, si las añades, el nombre y el teléfono del destinatario, notas, prioridad, horario y el resultado de cada entrega. Los datos personales de los destinatarios se guardan cifrados.
 - **Ajustes:** perfil de ruta, app de navegación preferida, apariencia y si autorizas la lectura con IA.
+- **Vehículo:** el tipo y, si los escribes, la matrícula, la marca y el modelo.
+- **Lugares:** los almacenes, oficinas y direcciones frecuentes que guardes.
+- **Empresa:** si creas una empresa o entras en una, su nombre, tu papel y las rutas que te da.
 - **Suscripción:** la confirmación de compra de Rutea Pro que envía la App Store o Google Play.
 
 ## Para qué los usamos
@@ -37,7 +40,17 @@ Cuando avisas a un cliente, la app prepara el mensaje y abre WhatsApp o los mens
 
 ## Ubicación
 
-La ubicación se usa para calcular la ruta desde donde estás, seguir tu posición en el mapa, darte las indicaciones del GPS, mostrar direcciones cercanas y avisarte al llegar a cada parada. Mientras hay una ruta en curso, la app también la usa con el móvil bloqueado o con otra app abierta, y deja de hacerlo cuando la ruta termina. Puedes desactivar el aviso de llegada en Ajustes y retirar el permiso en los ajustes del móvil. No guardamos tu historial de ubicaciones. Solo guardamos el punto de inicio de la ruta y, si quieres, el punto exacto de una puerta.
+La ubicación se usa para calcular la ruta desde donde estás, seguir tu posición en el mapa, darte las indicaciones del GPS, mostrar direcciones cercanas y avisarte al llegar a cada parada. Mientras hay una ruta en curso, la app también la usa con el móvil bloqueado o con otra app abierta, y deja de hacerlo cuando la ruta termina. Puedes desactivar el aviso de llegada en Ajustes y retirar el permiso en los ajustes del móvil. No guardamos tu historial de ubicaciones. Guardamos el punto de inicio de la ruta, el punto exacto de una puerta, si quieres, y la última posición durante una ruta de empresa, si aceptas compartirla.
+
+## Empresas y ubicación en directo
+
+Una empresa puede usar Rutea para organizar las rutas de sus repartidores. Solo entra en una empresa quien escribe un código de invitación, y puedes salir cuando quieras en Ajustes › Empresa.
+
+Los gestores de la empresa ven tu nombre, tu correo, tu vehículo y las rutas de la empresa que te han dado, con sus paradas y el resultado de cada entrega. No ven tus rutas personales ni tus lugares. Las fotos, las firmas y las notas de dirección siguen estando solo en tu móvil.
+
+La empresa solo ve tu ubicación si aceptas compartirla. Mientras haces una ruta de la empresa, la app envía tu posición a nuestro servidor unas cuatro veces por minuto, también con el móvil bloqueado o con otra app abierta. Guardamos solo la última posición, que sustituye a la anterior, y la borramos cuando la ruta termina o cuando dejas de compartir. No hay historial de recorridos. Puedes cambiar tu elección en cualquier momento en Ajustes › Empresa.
+
+La empresa decide para qué usa los datos de sus rutas y debe informar a sus repartidores. Nosotros tratamos esos datos por cuenta de ella.
 
 ## Dónde se guardan
 
@@ -60,6 +73,8 @@ Rutea Pro se compra con tu cuenta de Apple (App Store) o de Google (Google Play)
 ## Cuánto tiempo
 
 Los datos personales de las entregas (nombres, teléfonos y notas) se borran automáticamente a los 90 días. El resto de los datos se guarda mientras exista tu cuenta.
+
+Las rutas de una empresa pertenecen a la empresa. Si sales de ella, las rutas que no has terminado vuelven a la empresa y las ya hechas quedan en su historial. Si eliminas tu cuenta, esas rutas dejan de estar vinculadas a ti, aunque el nombre que el gestor dio a la ruta puede incluir el tuyo. Si el dueño elimina su cuenta, la empresa pasa a otro gestor; si no hay ninguno, se elimina con todas sus rutas.
 
 ## Tus derechos y cómo borrar la cuenta
 
