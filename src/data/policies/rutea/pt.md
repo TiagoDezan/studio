@@ -1,6 +1,6 @@
 # Política de Privacidade · Rutea
 
-_Última atualização: 10 de dezembro de 2026_
+_Última atualização: 30 de dezembro de 2026_
 
 O Rutea é um app da Noob Perdido Studio para entregadores: lê os endereços das etiquetas dos pacotes, coloca as paradas na melhor ordem e leva você até cada uma. Esta política explica que dados o app guarda, para quê e como você pode apagá-los.
 
@@ -13,6 +13,9 @@ O Rutea guarda só o necessário para planejar e fazer as suas rotas. Não tem a
 - **Conta:** e-mail, nome e senha (guardada de forma segura pelo nosso fornecedor de autenticação). Se você entrar com a Apple, recebemos o nome e o e-mail que a Apple partilhar (pode ser um e-mail de reencaminhamento).
 - **Rotas e entregas:** os endereços das paradas e, se você os adicionar, o nome e o telefone do destinatário, notas, prioridade, horário e o resultado de cada entrega. Os dados pessoais dos destinatários são guardados cifrados.
 - **Ajustes:** perfil de rota, app de navegação preferido, aparência e se você autoriza a leitura com IA.
+- **Veículo:** o tipo e, se você os escrever, a placa, a marca e o modelo.
+- **Lugares:** os armazéns, escritórios e endereços frequentes que você guardar.
+- **Empresa:** se você criar uma empresa ou entrar em uma, o nome dela, o seu papel e as rotas que ela lhe dá.
 - **Assinatura:** a confirmação de compra do Rutea Pro enviada pela App Store ou pelo Google Play.
 
 ## Para que os usamos
@@ -37,7 +40,17 @@ Quando você avisa um cliente, o app prepara a mensagem e abre o WhatsApp ou as 
 
 ## Localização
 
-A localização é usada para calcular a rota a partir de onde você está, seguir a sua posição no mapa, dar as indicações do GPS, mostrar endereços próximos e avisar quando você chega a cada parada. Enquanto há uma rota em andamento, o app também a usa com o celular bloqueado ou com outro app aberto, e para quando a rota termina. Você pode desligar o aviso de chegada em Ajustes e retirar a permissão nos ajustes do celular. Não guardamos o seu histórico de localizações. Só guardamos o ponto de início da rota e, se você quiser, o ponto exato de uma porta.
+A localização é usada para calcular a rota a partir de onde você está, seguir a sua posição no mapa, dar as indicações do GPS, mostrar endereços próximos e avisar quando você chega a cada parada. Enquanto há uma rota em andamento, o app também a usa com o celular bloqueado ou com outro app aberto, e para quando a rota termina. Você pode desligar o aviso de chegada em Ajustes e retirar a permissão nos ajustes do celular. Não guardamos o seu histórico de localizações. Guardamos o ponto de início da rota, o ponto exato de uma porta, se você quiser, e a última posição durante uma rota de empresa, se você aceitar compartilhá-la.
+
+## Empresas e localização ao vivo
+
+Uma empresa pode usar o Rutea para organizar as rotas dos seus entregadores. Só entra em uma empresa quem escreve um código de convite, e você pode sair quando quiser em Ajustes › Empresa.
+
+Os gestores da empresa veem o seu nome, o seu e-mail, o seu veículo e as rotas da empresa que lhe foram dadas, com as paradas e o resultado de cada entrega. Não veem as suas rotas pessoais nem os seus lugares. As fotos, as assinaturas e as notas de endereço continuam só no seu celular.
+
+A empresa só vê a sua localização se você aceitar compartilhá-la. Enquanto você faz uma rota da empresa, o app envia a sua posição ao nosso servidor cerca de quatro vezes por minuto, também com o celular bloqueado ou com outro app aberto. Guardamos só a última posição, que substitui a anterior, e a apagamos quando a rota termina ou quando você deixa de compartilhar. Não há histórico de percursos. Você pode mudar a sua escolha a qualquer momento em Ajustes › Empresa.
+
+A empresa decide para que usa os dados das suas rotas e deve informar os seus entregadores. Nós tratamos esses dados por conta dela.
 
 ## Onde ficam guardados
 
@@ -60,6 +73,8 @@ O Rutea Pro é comprado com a sua conta Apple (App Store) ou Google (Google Play
 ## Por quanto tempo
 
 Os dados pessoais das entregas (nomes, telefones e notas) são apagados automaticamente ao fim de 90 dias. O resto dos dados é guardado enquanto a sua conta existir.
+
+As rotas de uma empresa pertencem à empresa. Se você sair dela, as rotas que não terminou voltam para a empresa e as já feitas ficam no histórico dela. Se você apagar a sua conta, essas rotas deixam de estar ligadas a você, embora o nome que o gestor deu à rota possa incluir o seu. Se o dono apagar a conta, a empresa passa para outro gestor; se não houver nenhum, é apagada com todas as suas rotas.
 
 ## Os seus direitos e como apagar a conta
 

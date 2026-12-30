@@ -1,6 +1,6 @@
 # Privacy Policy · Rutea
 
-_Last updated: December 10, 2026_
+_Last updated: December 30, 2026_
 
 Rutea is an app by Noob Perdido Studio for delivery drivers: it reads addresses from parcel labels, puts the stops in the best order and takes you to each one. This policy explains what data the app keeps, why, and how you can delete it.
 
@@ -13,6 +13,9 @@ Rutea keeps only what it needs to plan and run your routes. It has no ads, doesn
 - **Account:** email, name and password (stored securely by our authentication provider). If you sign in with Apple, we receive the name and email Apple shares (it may be a relay address).
 - **Routes and deliveries:** stop addresses and, if you add them, the recipient's name and phone, notes, priority, time window and the result of each delivery. Recipients' personal data is stored encrypted.
 - **Settings:** route profile, preferred navigation app, appearance and whether you allow AI reading.
+- **Vehicle:** its type and, if you enter them, the plate, make and model.
+- **Places:** the warehouses, offices and frequent addresses you save.
+- **Company:** if you create or join a company, its name, your role and the routes it gives you.
 - **Subscription:** the Rutea Pro purchase confirmation sent by the App Store or Google Play.
 
 ## How we use it
@@ -37,7 +40,17 @@ When you notify a customer, the app prepares the message and opens WhatsApp or y
 
 ## Location
 
-Location is used to plan the route from where you are, follow you on the map, give you GPS directions, show nearby addresses and tell you when you reach each stop. While a route is in progress, the app also uses it with the phone locked or another app open, and stops when the route ends. You can turn off the arrival alert in Settings and remove the permission in your phone's settings. We don't keep a location history. We only keep the route's starting point and, if you want, the exact spot of a door.
+Location is used to plan the route from where you are, follow you on the map, give you GPS directions, show nearby addresses and tell you when you reach each stop. While a route is in progress, the app also uses it with the phone locked or another app open, and stops when the route ends. You can turn off the arrival alert in Settings and remove the permission in your phone's settings. We don't keep a location history. We keep the route's starting point, the exact spot of a door, if you want, and your latest position during a company route, if you agree to share it.
+
+## Companies and live location
+
+A company can use Rutea to organize its drivers' routes. You only join a company by entering an invitation code, and you can leave at any time under Settings › Company.
+
+The company's managers see your name, your email, your vehicle and the company routes given to you, with their stops and the result of each delivery. They don't see your personal routes or your places. Photos, signatures and address notes still stay on your phone only.
+
+The company only sees your location if you agree to share it. While you drive a company route, the app sends your position to our server about four times a minute, also with the phone locked or another app open. We keep only the latest position, which replaces the one before, and delete it when the route ends or when you stop sharing. There is no history of where you have been. You can change your choice at any time under Settings › Company.
+
+The company decides what it uses its route data for and must inform its drivers. We process that data on its behalf.
 
 ## Where it's stored
 
@@ -60,6 +73,8 @@ Rutea Pro is bought with your Apple account (App Store) or Google account (Googl
 ## How long
 
 Delivery personal data (names, phone numbers and notes) is deleted automatically after 90 days. Everything else is kept while your account exists.
+
+A company's routes belong to the company. If you leave it, the routes you haven't finished go back to the company and the ones already done stay in its history. If you delete your account, those routes are no longer linked to you, although the name the manager gave the route may include yours. If the owner deletes their account, the company passes to another manager; if there is none, it is deleted with all its routes.
 
 ## Your rights and deleting your account
 
